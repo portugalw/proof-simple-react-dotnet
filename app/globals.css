@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+:root {
+  --nayax-yellow: #FFCD00;
+  --nayax-dark: #262626;
+  --nayax-white: #FFFFFF;
+  --nayax-grey: #F3F3F3;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  /* Substituto para Hurme Geometric Sans 3 */
+  background-color: var(--nayax-grey);
+  margin: 0;
+  color: var(--nayax-dark);
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background: var(--nayax-white);
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  /* Bento Box Style composition idea: clean zones */
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  display: block;
+}
+
+.logo span {
+  color: var(--nayax-yellow);
+}
+
+h2 {
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+  text-align: left;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 8px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="file"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+.btn-primary {
+  background-color: var(--nayax-yellow);
+  color: var(--nayax-dark);
+  border: none;
+  padding: 12px 24px;
+  font-weight: 700;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #e6b800;
+}
+
+.success-msg {
+  color: green;
+  margin-top: 10px;
+}
+
+.error-msg {
+  color: red;
+  margin-top: 10px;
+}
+
+/* Adicione isso ao final do arquivo App.css existente */
+
+.header-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 10px;
+}
+
+.btn-link {
+  background: none;
+  border: none;
+  color: #999;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.btn-link:hover {
+  color: var(--nayax-dark);
+}
+
+/* Garante que botões desabilitados pareçam inativos */
+button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
